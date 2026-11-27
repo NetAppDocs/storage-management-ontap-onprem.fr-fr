@@ -161,7 +161,7 @@ NOTE: Si vous n'avez pas de connecteur, vous ne pouvez pas effectuer de mises à
 
 Lorsque vous découvrez un cluster ONTAP sur site à partir de la console BlueXP , vous verrez désormais une seule option :
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-discover-on-prem-ontap.png["Une capture d'écran qui montre l'option Discover on-premises ONTAP disponible lors de la création d'un environnement de travail"]
+image:screenshot-discover-on-prem-ontap.png["Une capture d'écran qui montre l'option Discover on-premises ONTAP disponible lors de la création d'un environnement de travail"]
 
 Auparavant, il existait des flux distincts pour la découverte directe et pour la découverte avec un connecteur.  Ces deux options sont toujours disponibles, mais fusionnées en un seul flux.
 
@@ -208,7 +208,7 @@ https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-discovering-o
 
 Pour les clusters ONTAP sur site découverts via un connecteur, la vue Standard dans BlueXP affiche désormais les volumes FlexGroup créés via System Manager ou l'interface de ligne de commande ONTAP .  Vous pouvez également gérer ces volumes en les clonant, en modifiant leurs paramètres, en les supprimant, etc.
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-flexgroup-volumes.png["Une capture d’écran qui montre un volume FlexGroup sur la page Volumes pour un cluster ONTAP sur site."]
+image:screenshot-flexgroup-volumes.png["Une capture d’écran qui montre un volume FlexGroup sur la page Volumes pour un cluster ONTAP sur site."]
 
 BlueXP ne prend pas en charge la création de volumes FlexGroup .  Vous devrez continuer à utiliser System Manager ou l’interface de ligne de commande pour créer des volumes FlexGroup .
 
@@ -226,7 +226,7 @@ Nous avons introduit une nouvelle page de présentation pour fournir des détail
 
 Vous pouvez également afficher les détails sur l’intégration avec d’autres services BlueXP qui permettent la hiérarchisation des données, la réplication des données et les sauvegardes.
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-overview.png["Une capture d’écran qui montre la page Présentation d’un cluster ONTAP sur site."]
+image:screenshot-overview.png["Une capture d’écran qui montre la page Présentation d’un cluster ONTAP sur site."]
 
 
 
@@ -235,7 +235,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onpr
 
 Nous avons repensé la page Volumes pour fournir un résumé des volumes d’un cluster.  Le résumé vous indique le nombre total de volumes, la quantité de capacité provisionnée, la capacité utilisée et réservée, ainsi que la quantité de données hiérarchisées.
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-volumes.png["Une capture d’écran qui montre la page Volumes pour un cluster ONTAP sur site."]
+image:screenshot-volumes.png["Une capture d’écran qui montre la page Volumes pour un cluster ONTAP sur site."]
 
 
 
